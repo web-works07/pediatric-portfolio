@@ -1052,12 +1052,12 @@ iframe {
 .c-btn__tel::before {
   content: "";
   position: absolute;
-  background: url(../../../images/Phone\ call.png);
+  background: url("../images/tel.svg");
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
-  width: 1.875rem;
-  height: 1.875rem;
+  width: 3.125rem;
+  height: 3.125rem;
   top: 50%;
   left: 12%;
   -webkit-transform: translateY(-50%);
@@ -1529,6 +1529,7 @@ iframe {
     -webkit-flex-direction: column;
         -ms-flex-direction: column;
             flex-direction: column;
+    padding-inline: 1.5rem;
   }
 }
 
@@ -1586,6 +1587,7 @@ iframe {
 }
 @media screen and (max-width: 767px) {
   .p-news__link a {
+    display: block;
     -webkit-column-gap: 3.75rem;
        -moz-column-gap: 3.75rem;
             column-gap: 3.75rem;
