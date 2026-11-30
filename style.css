@@ -552,7 +552,7 @@ body:has(#menu-btn-check:checked) {
   right: 2%;
   width: 9.375rem;
   height: 11.25rem;
-  background: url(../../images/penguin_circus.png);
+  background: url(../images/penguin_circus.png);
   background-repeat: no-repeat;
   background-position: right bottom;
   background-size: contain;
@@ -571,7 +571,7 @@ body:has(#menu-btn-check:checked) {
   right: 12%;
   width: 28.75rem;
   height: 11.25rem;
-  background: url(../../images/tree_bottom_line.png);
+  background: url(../images/tree_bottom_line.png);
   background-repeat: repeat-x;
   background-position: right bottom;
   background-size: contain;
@@ -982,7 +982,7 @@ iframe {
 .c-btn__web-reservation::before {
   content: "";
   position: absolute;
-  background: url(../../../images/WEB-icon.png);
+  background: url(../images/WEB-icon.png);
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -1018,7 +1018,7 @@ iframe {
 .c-btn__web-reservation--sp::before {
   content: "";
   position: absolute;
-  background: url(../../../images/WEB-icon.png);
+  background: url(../images/WEB-icon.png);
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -1052,7 +1052,7 @@ iframe {
 .c-btn__tel::before {
   content: "";
   position: absolute;
-  background: url(./images/tel.svg);
+  background: url(../images/tel.svg);
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -1083,7 +1083,7 @@ iframe {
 .c-btn__tel--sp::before {
   content: "";
   position: absolute;
-  background: url(../../../images/tel.svg);
+  background: url(../images/tel.svg);
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -2340,7 +2340,7 @@ iframe {
 }
 
 .p-feature__area {
-  background: url("../../../images02/feature-blue.png");
+  background: url("../images02/feature-blue.png");
   background-repeat: no-repeat;
   background-size: 100% 100%;
   padding-block: 11.25rem 18.75rem;
@@ -2349,7 +2349,7 @@ iframe {
 }
 @media screen and (max-width: 767px) {
   .p-feature__area {
-    background: url(../../../images06/sp-feature_nami-blue.png);
+    background: url(../images06/sp-feature_nami-blue.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     padding-block: 6.25rem 10rem;
@@ -2446,7 +2446,7 @@ iframe {
 }
 
 .p-feature__house {
-  background: url("../../../images02/sub-feature-house.png") no-repeat center top;
+  background: url("../images02/sub-feature-house.png") no-repeat center top;
   background-size: 100% 100%;
   width: 100%;
   margin-inline: auto;
@@ -2454,7 +2454,7 @@ iframe {
 }
 @media screen and (max-width: 767px) {
   .p-feature__house {
-    background: url(../../../images06/sp-sub_feature-house.png);
+    background: url(../images06/sp-sub_feature-house.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     max-width: 24.5625rem;
@@ -2788,7 +2788,7 @@ iframe {
   right: 1.25rem;
   -webkit-transform: translateX(-50%);
           transform: translateX(-50%);
-  background: url(../../../images05/news-arrow.svg) no-repeat center center;
+  background: url(../images05/news-arrow.svg) no-repeat center center;
   width: 3.125rem;
   height: 0.625rem;
   /* ▼ ここが一番重要！「どのプロパティを、何秒かけて変化させるか」を指定する */
