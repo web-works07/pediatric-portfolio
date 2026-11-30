@@ -982,7 +982,7 @@ iframe {
 .c-btn__web-reservation::before {
   content: "";
   position: absolute;
-  background: url(../../../images/WEB-icon.png);
+  background: url(../images/WEB-icon.png);
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
